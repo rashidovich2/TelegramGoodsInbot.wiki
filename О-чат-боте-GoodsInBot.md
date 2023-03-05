@@ -125,6 +125,19 @@ Overall, Telegram chatbot is a powerful tool for businesses to engage with custo
 В целом, чат-бот Telegram — это мощный инструмент для взаимодействия с клиентами и предоставления персонализированного обслуживания клиентов. Его можно использовать для автоматизации обслуживания клиентов, сбора отзывов клиентов и измерения их удовлетворенности.
 
 
+## III. Implementation
+### Пользовательский интерфейс
+<p>
+All users have his own UI, suggested to list of functions.
+</p>
+
+
+## III. Реализация
+### Пользовательский интерфейс
+<p>
+Для каждой из ролей бота - собирается свой интерфейс.
+</p>
+
 ## IV. Benefits
 ### Lean Sales Management
 As a cost saving that can be achieved by using a chatbot.
