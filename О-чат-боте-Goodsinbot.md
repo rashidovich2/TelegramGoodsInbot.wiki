@@ -103,10 +103,10 @@ Telegram chat bots offer a number of benefits to businesses, including:
 5. Улучшенная аналитика. Чат-боты могут предоставить предприятиям ценную информацию о поведении клиентов, что может помочь улучшить обслуживание клиентов и маркетинговые стратегии. Это может помочь улучшить удержание клиентов и увеличить продажи.
 
 
+
 ## Design and Development 
 ### Architecture 
 
-Presentation Architecture of a Chat Bot in Telegram
 
 Chat bots in Telegram can be used to provide an interactive experience to users. The presentation architecture of a chat bot in Telegram consists of three main components: the user interface (UI), the natural language processing (NLP) engine, and the backend services. 
 
@@ -119,7 +119,7 @@ The backend services are responsible for connecting the chat bot to external ser
 By combining the UI, NLP engine, and backend services, a chat bot in Telegram can provide an interactive experience to users.
 
 
-## Дизайн и развитие
+## Дизайн и разработка
 ### Архитектура
 
 Чат-боты в Telegram можно использовать для интерактивного взаимодействия с пользователями. Архитектура представления чат-бота в Telegram состоит из трех основных компонентов: пользовательского интерфейса (UI), механизма обработки естественного языка (NLP) и серверных служб.
@@ -131,7 +131,6 @@ By combining the UI, NLP engine, and backend services, a chat bot in Telegram ca
 Серверные службы отвечают за подключение чат-бота к внешним службам, таким как базы данных и API. Это позволяет чат-боту получать доступ к информации и выполнять такие задачи, как бронирование мест, бронирование рейсов и предоставление прогнозов погоды.
 
 Комбинируя пользовательский интерфейс, механизм NLP и серверные службы, чат-бот в Telegram может предоставить пользователям интерактивный опыт.
-
 
 
 ### Platforms
