@@ -6,7 +6,6 @@ I. Introduction
 II. Design and Development 
     A. Architecture 
     B. Platforms 
-    C. Tools 
 
 III. Implementation 
     A. User Interface 
@@ -31,7 +30,6 @@ I. Введение
 II. Дизайн и развитие
    А. Архитектура
    B. Платформы
-   С. Инструменты
 
 III. Реализация
    А. Пользовательский интерфейс
@@ -177,7 +175,6 @@ Overall, Telegram chatbot is a powerful tool for businesses to engage with custo
 В заключение, чат-боты могут помочь предприятиям сэкономить деньги за счет автоматизации обслуживания клиентов, снижения стоимости поддержки клиентов и повышения удовлетворенности клиентов.
 
 
-
 ##Increased Efficiency
 
 Chatbots are computer programs that interact with users in a natural language. They are becoming increasingly popular in the business world, as they can help companies automate tasks and streamline processes.
@@ -202,7 +199,6 @@ In conclusion, chatbots can be a powerful tool for businesses looking to improve
 Чат-боты также могут помочь компаниям улучшить свои маркетинговые усилия, предоставляя персонализированные рекомендации и целевые предложения. Их также можно использовать для сбора отзывов клиентов, которые можно использовать для улучшения продуктов и услуг.
 
 Наконец, чат-боты могут помочь предприятиям улучшить свои внутренние процессы, автоматизируя рутинные задачи, такие как ввод данных и планирование. Это может помочь уменьшить количество ошибок и повысить эффективность.
-
 
 
 ## High Class Customer Service
@@ -235,8 +231,6 @@ In conclusion, chatbots can be a great way to improve customer service. They pro
 
 ## Conclusion 
 ### Future Directions
-
-Good morning, everyone. Today I’m here to discuss the future of chatbots and how they will continue to evolve in the years to come. 
 
 Chatbots have become increasingly popular in recent years, and their potential applications are endless. They are being used in a variety of industries, from customer service to healthcare and beyond. In the future, chatbots will become even more advanced and capable of performing more complex tasks.
 
