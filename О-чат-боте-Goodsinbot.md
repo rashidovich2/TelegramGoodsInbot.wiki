@@ -159,7 +159,7 @@ In conclusion, chatbots can help businesses save money by automating customer se
 В заключение, чат-боты могут помочь предприятиям сэкономить деньги за счет автоматизации обслуживания клиентов, снижения стоимости поддержки клиентов и повышения удовлетворенности клиентов.
 
 
-##Increased Efficiency
+### Increased Efficiency
 
 Chatbots are computer programs that interact with users in a natural language. They are becoming increasingly popular in the business world, as they can help companies automate tasks and streamline processes.
 
@@ -183,7 +183,7 @@ In conclusion, chatbots can be a powerful tool for businesses looking to improve
 Наконец, чат-боты могут помочь предприятиям улучшить свои внутренние процессы, автоматизируя рутинные задачи, такие как ввод данных и планирование. Это может помочь уменьшить количество ошибок и повысить эффективность.
 
 
-## High Class Customer Service
+### High Class Customer Service
 
 Chatbots are automated computer programs that use artificial intelligence (AI) to simulate human conversations. They can be used to provide customer service by answering inquiries, providing product and service information, and troubleshooting customer issues.
 
@@ -196,7 +196,7 @@ Finally, chatbots can provide customers with personalized service. Chatbots can 
 In conclusion, chatbots can be a great way to improve customer service. They provide customers with a faster response time, can handle multiple conversations at once, and can provide personalized service.
 
 
-## Сервис высокого класса
+### Сервис высокого класса
 
 Чат-боты — это автоматизированные компьютерные программы, использующие искусственный интеллект (ИИ) для имитации человеческих разговоров. Их можно использовать для обслуживания клиентов, отвечая на запросы, предоставляя информацию о продуктах и ​​услугах и устраняя проблемы клиентов.
 
