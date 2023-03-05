@@ -45,7 +45,7 @@ V. Заключение
 
 ## I. Introduction 
 ### Overview
-
+![ChatBot](https://aliplaces.ru/0001.jpg)
 A chat bot is a computer program that is designed to simulate a conversation with a human user. It can be used to provide customer service, answer questions, and provide other services.
 Telegram is a popular messaging application that allows users to communicate with each other in real-time. It also allows users to create their own chat bots.
 Chat bots in Telegram can be used for a variety of purposes. For example, they can be used to provide customer service, answer questions, and provide other services. They can also be used for marketing purposes, such as sending out promotional messages and providing product information.
