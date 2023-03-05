@@ -9,8 +9,7 @@ II. Design and Development
 
 III. Implementation 
     A. User Interface 
-    B. Natural Language Processing 
-    C. AI and Machine Learning 
+    B. Object model
 
 IV. Benefits 
     A. Cost Savings 
@@ -33,8 +32,7 @@ II. Дизайн и развитие
 
 III. Реализация
    А. Пользовательский интерфейс
-   B. Обработка естественного языка
-   C. ИИ и машинное обучение
+   B. Объектная модель
 
 IV. Преимущества
    А. Экономия затрат
