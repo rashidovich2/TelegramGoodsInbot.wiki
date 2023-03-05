@@ -45,7 +45,7 @@ V. Заключение
    A. Будущие направления
 
 
-## Introduction 
+## I. Introduction 
 ### Overview
 
 A chat bot is a computer program that is designed to simulate a conversation with a human user. It can be used to provide customer service, answer questions, and provide other services.
@@ -102,7 +102,7 @@ Telegram chat bots offer a number of benefits to businesses, including:
 
 
 
-## Design and Development 
+## II. Design and Development 
 ### Architecture 
 
 
@@ -117,7 +117,7 @@ The backend services are responsible for connecting the chat bot to external ser
 By combining the UI, NLP engine, and backend services, a chat bot in Telegram can provide an interactive experience to users.
 
 
-## Дизайн и разработка
+## I. Дизайн и разработка
 ### Архитектура
 
 Чат-боты в Telegram можно использовать для интерактивного взаимодействия с пользователями. Архитектура представления чат-бота в Telegram состоит из трех основных компонентов: пользовательского интерфейса (UI), механизма обработки естественного языка (NLP) и серверных служб.
@@ -159,7 +159,7 @@ Overall, Telegram chatbot is a powerful tool for businesses to engage with custo
 
 
 
-## Преимущества
+## II. Преимущества
 ### Экономия средств
 
 В качестве экономии средств, которую можно достичь при использовании чат-бота.
@@ -187,9 +187,16 @@ Finally, chatbots can help businesses improve their internal processes by automa
 
 In conclusion, chatbots can be a powerful tool for businesses looking to improve their efficiency. They can help automate customer service tasks, improve marketing efforts, and streamline internal processes. Thank you for your time.
 
+##III. Implementation 
+###    A. User Interface 
+###    B. Object Model
+
+##III. Реализация
+###   А. Пользовательский интерфейс
+###   B. Объектная модель
 
 
-## Преимущества
+## IV. Преимущества
 ### Повышение эффективности
 
 Чат-боты — это компьютерные программы, которые взаимодействуют с пользователями на естественном языке. Они становятся все более популярными в деловом мире, поскольку могут помочь компаниям автоматизировать задачи и оптимизировать процессы.
@@ -201,7 +208,7 @@ In conclusion, chatbots can be a powerful tool for businesses looking to improve
 Наконец, чат-боты могут помочь предприятиям улучшить свои внутренние процессы, автоматизируя рутинные задачи, такие как ввод данных и планирование. Это может помочь уменьшить количество ошибок и повысить эффективность.
 
 
-## High Class Customer Service
+## IV. High Class Customer Service
 
 Chatbots are automated computer programs that use artificial intelligence (AI) to simulate human conversations. They can be used to provide customer service by answering inquiries, providing product and service information, and troubleshooting customer issues.
 
@@ -229,7 +236,7 @@ In conclusion, chatbots can be a great way to improve customer service. They pro
 
 
 
-## Conclusion 
+## V. Conclusion 
 ### Future Directions
 
 Chatbots have become increasingly popular in recent years, and their potential applications are endless. They are being used in a variety of industries, from customer service to healthcare and beyond. In the future, chatbots will become even more advanced and capable of performing more complex tasks.
@@ -244,7 +251,7 @@ These are just a few of the many possibilities for the future of chatbots. As te
 
 
 
-## Заключение
+## V. Заключение
 ### Будущие направления
 
 В последние годы чат-боты становятся все более популярными, и их потенциальное применение безгранично. Они используются в самых разных отраслях, от обслуживания клиентов до здравоохранения и не только. В будущем чат-боты станут еще более продвинутыми и смогут выполнять более сложные задачи.
