@@ -51,9 +51,8 @@ V. Заключение
 
 ## Introduction 
 ### Overview
-'''
+
 A chat bot is a computer program that is designed to simulate a conversation with a human user. It can be used to provide customer service, answer questions, and provide other services.
-'''
 
 Telegram is a popular messaging application that allows users to communicate with each other in real-time. It also allows users to create their own chat bots.
 
@@ -89,7 +88,6 @@ Telegram chat bots offer a number of benefits to businesses, including:
 4. Improved Brand Awareness: Chat bots can help to improve brand awareness, as they can provide automated responses to customer queries and inquiries. This can help to build customer loyalty and increase customer satisfaction. 
 
 5. Improved Analytics: Chat bots can provide businesses with valuable insights into customer behavior, which can help to improve customer service and marketing strategies. This can help to improve customer retention and increase sales.
-
 
 
 ## Преимущества
@@ -150,6 +148,7 @@ Overall, Telegram chatbot is a powerful tool for businesses to engage with custo
 
 
 ### Платформы
+
 Чат-бот Telegram — это мощный инструмент, который позволяет компаниям общаться с клиентами в режиме реального времени. Это диалоговый интерфейс, который позволяет пользователям взаимодействовать с бизнесом, отправляя и получая сообщения.
 
 Чат-бот Telegram — отличный способ увеличить вовлеченность клиентов и автоматизировать обслуживание клиентов. Его можно использовать для ответов на запросы клиентов, предоставления информации о продуктах и ​​даже для обработки заказов. Его можно использовать для предоставления персонализированного обслуживания клиентов и помощи клиентам в поиске нужного продукта или услуги.
@@ -163,6 +162,7 @@ Overall, Telegram chatbot is a powerful tool for businesses to engage with custo
 
 ## Преимущества
 ### Экономия средств
+
 В качестве экономии средств, которую можно достичь при использовании чат-бота.
 
 Чат-боты быстро становятся популярным инструментом для бизнеса, поскольку они могут помочь автоматизировать обслуживание клиентов, сократить расходы и повысить удовлетворенность клиентов.
@@ -176,7 +176,9 @@ Overall, Telegram chatbot is a powerful tool for businesses to engage with custo
 В заключение, чат-боты могут помочь предприятиям сэкономить деньги за счет автоматизации обслуживания клиентов, снижения стоимости поддержки клиентов и повышения удовлетворенности клиентов.
 
 
+
 ##Increased Efficiency
+
 Chatbots are computer programs that interact with users in a natural language. They are becoming increasingly popular in the business world, as they can help companies automate tasks and streamline processes.
 
 Chatbots can help businesses save time and money by automating customer service tasks such as answering common inquiries, taking orders, and providing product information. This can free up customer service representatives to focus on more complex tasks that require a human touch.
@@ -186,6 +188,7 @@ Chatbots can also help businesses improve their marketing efforts by providing p
 Finally, chatbots can help businesses improve their internal processes by automating mundane tasks such as data entry and scheduling. This can help reduce errors and increase efficiency.
 
 In conclusion, chatbots can be a powerful tool for businesses looking to improve their efficiency. They can help automate customer service tasks, improve marketing efforts, and streamline internal processes. Thank you for your time.
+
 
 
 ## Преимущества
