@@ -1,58 +1,59 @@
 
 ## Table of Contents
 I. Introduction 
-A. Overview 
-B. Benefits 
+    A. Overview 
+    B. Benefits 
 
 II. Design and Development 
-A. Architecture 
-B. Platforms 
-C. Tools 
+    A. Architecture 
+    B. Platforms 
+    C. Tools 
 
 III. Implementation 
-A. User Interface 
-B. Natural Language Processing 
-C. AI and Machine Learning 
+    A. User Interface 
+    B. Natural Language Processing 
+    C. AI and Machine Learning 
 
 IV. Benefits 
-A. Cost Savings 
-B. Increased Efficiency 
-C. Improved Customer Service 
+    A. Cost Savings 
+    B. Increased Efficiency 
+    C. Improved Customer Service 
 
 V. Conclusion 
-A. Summary 
-B. Future Directions
+    A. Summary 
+    B. Future Directions
 
 
 ## Оглавление
 
 I. Введение
-А. Обзор
-B. Преимущества
+   А. Обзор
+   B. Преимущества
 
 II. Дизайн и развитие
-А. Архитектура
-B. Платформы
-С. Инструменты
+   А. Архитектура
+   B. Платформы
+   С. Инструменты
 
 III. Реализация
-А. Пользовательский интерфейс
-B. Обработка естественного языка
-C. ИИ и машинное обучение
+   А. Пользовательский интерфейс
+   B. Обработка естественного языка
+   C. ИИ и машинное обучение
 
 IV. Преимущества
-А. Экономия затрат
-B. Повышение эффективности
-C. Улучшение обслуживания клиентов
+   А. Экономия затрат
+   B. Повышение эффективности
+   C. Улучшение обслуживания клиентов
 
 V. Заключение
-A. Будущие направления
+   A. Будущие направления
 
 
 ## Introduction 
 ### Overview
-
+'''
 A chat bot is a computer program that is designed to simulate a conversation with a human user. It can be used to provide customer service, answer questions, and provide other services.
+'''
 
 Telegram is a popular messaging application that allows users to communicate with each other in real-time. It also allows users to create their own chat bots.
 
